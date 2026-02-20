@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: lavenderblush;
+  padding: 30px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+}
+
+button {
+    width: 100%;
+  padding: 10px 10px;
+  cursor: pointer;
+  border-radius: 20px;
+  color: #000;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+#successMessage {
+  color: green;
+  margin-top: 10px;
+}
